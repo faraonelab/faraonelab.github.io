@@ -1,0 +1,18 @@
+---
+title: "CTRIC Team Wins $10,000 to Develop a Fungus-Based Tick Yard Spray"
+date: '2026-11-19'
+image: ../fungus/fungi.webp
+description: "[Read more](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/no-healthcare-problem-too-big-for-acadia-s-interdisciplinary-teams-of-researchers.html)"
+author:
+  name: Luis Anholeto
+---
+
+![](../fungus/fungi.webp){fig-align="center"}
+
+A team from the Canadian Tick Research and Innovation Centre (CTRIC) won one of three $10,000 grants at the launch of Acadia's Health and Wellness Institute. Their project, "Healthy Backyards, Healthy Communities," is developing a yard spray based on a fungus that showed a 70% mortality rate in blacklegged ticks. The goal is to reduce tick populations around homes, schools, parks, and trails.
+
+The team brings together Nicoletta Faraone and Luis Anholeto (Chemistry), Kirk Hillier and Laura Ferguson (Biology), and Burc Kayahan (Economics).
+
+[Read the full story from Acadia University](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/no-healthcare-problem-too-big-for-acadia-s-interdisciplinary-teams-of-researchers.html)
+
+{{< include /_share-buttons.html >}}
