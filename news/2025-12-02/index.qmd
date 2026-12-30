@@ -1,0 +1,19 @@
+---
+title: "Award-Winning Tick Repellent Makes National News"
+date: '2025-12-02'
+image: ../2026-02-13-nicoletta/featured.jpeg
+description: "[Read more](https://www.theweathernetwork.com/en/news/lifestyle/health/canadian-tick-researcher-makes-breakthrough-at-new-tickery-acadian-university)"
+author:
+  name: Luis Anholeto
+---
+
+![](../2026-02-13-nicoletta/featured.jpeg){fig-align="center"}
+
+The fabric spray that earned Dr. Nicoletta Faraone the Mitacs Award for Outstanding Innovation has been featured by The Weather Network and CTV News. Developed with the Nova Scotia company AtlanTick, the spray uses essential oils and is applied to clothing and camping gear. The active ingredient is encapsulated, so it sticks to fabric and is released slowly for long-lasting protection.
+
+**In the news**
+
+- [The Weather Network: Game-changing, long-lasting tick repellent developed by researcher](https://www.theweathernetwork.com/en/news/lifestyle/health/canadian-tick-researcher-makes-breakthrough-at-new-tickery-acadian-university)
+- [CTV News: N.S. researcher develops award-winning idea to keep ticks at bay](https://www.cp24.com/news/canada/2025/12/03/ns-researcher-develops-award-winning-idea-to-keep-ticks-at-bay/)
+
+{{< include /_share-buttons.html >}}
