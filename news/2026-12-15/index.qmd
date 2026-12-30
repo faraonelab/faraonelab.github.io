@@ -1,0 +1,20 @@
+---
+title: "Public Health Insight Podcast Features Dr. Nicoletta Faraone in Three-Part Series"
+date: '2026-12-15'
+image: ../../images/Nicoletta-Faraone.jpg
+description: "[Read more](https://thepublichealthinsight.com/podcast/could-plants-hold-the-key-to-preventing-tick-bites/)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../images/Nicoletta-Faraone.jpg){fig-align="center"}
+
+The *Public Health Insight Podcast* spoke with Dr. Nicoletta Faraone, Director of the Canadian Tick Research and Innovation Centre (CTRIC), in a three-part series hosted by Gordon Thane. The episodes follow her path from plant chemistry to tick research, explain how ticks find their hosts and why they are spreading, and explore how plant-derived compounds could help prevent tick bites.
+
+**Listen to the episodes**
+
+- [Part 1: The Chemist Taking On an Emerging Public Health Threat](https://thepublichealthinsight.com/podcast/the-chemist-taking-on-an-emerging-public-health-threat/)
+- [Part 2: How Ticks Find Us and Why They're Spreading](https://thepublichealthinsight.com/podcast/how-ticks-find-us-and-why-theyre-spreading/)
+- [Part 3: Could Plants Hold the Key to Preventing Tick Bites?](https://thepublichealthinsight.com/podcast/could-plants-hold-the-key-to-preventing-tick-bites/)
+
+{{< include /_share-buttons.html >}}
