@@ -26,6 +26,8 @@ format:
 ## [**Canadian Tick Research & Innovation Centre**]{.ctric-hero-title}
 
 [Advancing Canada's capacity in tick rearing, pathogen diagnostics, and repellency research — protecting human, animal, and ecosystem health.]{.ctric-hero-sub}
+
+[Visit the official CTRIC website](https://ctric.ca/){.ctric-btn style="background: #2B7A8B; color: #ffffff !important;"}
 :::
 ::::
 
@@ -69,7 +71,7 @@ CTRIC operates under biosafety standards, ensuring that all ticks produced are r
 ::: ctric-card
 **<i class="bi bi-globe2"></i> Reducing foreign dependency**
 
-CTRIC will provide locally reared ticks that are genetically relevant to Canadian environments, produced under rigorous biosafety standards — alongside fast, reliable pathogen testing for tick-borne diseases.
+CTRIC provides locally reared ticks that are genetically relevant to Canadian environments, produced under rigorous biosafety standards — alongside fast, reliable pathogen testing for tick-borne diseases.
 :::
 :::::::
 :::::::::
@@ -87,13 +89,13 @@ CTRIC will provide locally reared ticks that are genetically relevant to Canadia
 
 ## Three core service streams
 
-[CTRIC will offer specialized, fee-for-service capabilities to universities, government agencies, and industry partners across Canada and internationally.]{.ctric-section-sub}
+[CTRIC offers specialized, fee-for-service capabilities to universities, government agencies, and industry partners across Canada and internationally.]{.ctric-section-sub}
 
 :::: ctric-pillar
 ::: ctric-pillar-body
 <i class="bi bi-check-circle-fill"></i> **Tick rearing & supply**
 
-Large-scale rearing of *Ixodes scapularis* (blacklegged tick) and *Dermacentor variabilis* (American dog tick) using artificial feeding systems — no live animals required. Canadian-reared ticks for academic, government, and commercial clients, with distribution beginning soon.
+Large-scale rearing of *Ixodes scapularis* (blacklegged tick) and *Dermacentor variabilis* (American dog tick) using artificial feeding systems — no live animals required. Canadian-reared ticks for academic, government, and commercial clients.
 :::
 ::::
 
@@ -127,25 +129,25 @@ Controlled laboratory evaluation of acaricides and repellents under standardized
 
 ## CTRIC and its amenities
 
-[Once operational, CTRIC will be housed within Acadia's Huestis Innovation Pavilion — purpose-built for tick research, from colony maintenance and live tick supply to pathogen diagnostics and product testing.]{.ctric-section-sub}
+[CTRIC operates in Acadia's Huestis Innovation Pavilion, in a facility purpose-built for tick research, from colony maintenance and live tick supply to pathogen diagnostics and product testing.]{.ctric-section-sub}
 
 :::::: ctric-amenity-grid
 ::: ctric-amenity-card
 [Tick rearing]{.ctric-amenity-header}
 
-CTRIC will maintain year-round colonies of *Ixodes scapularis* and *Dermacentor variabilis* under controlled conditions, producing healthy, pathogen-screened ticks at every life stage. Ticks will be available for supply to research institutions, government agencies, and commercial partners, with the scale and consistency needed to support long-term programs.
+CTRIC maintains year-round colonies of *Ixodes scapularis* and *Dermacentor variabilis* under controlled conditions, producing healthy, pathogen-screened ticks at every life stage. Ticks are available to research institutions, government agencies, and commercial partners, with the scale and consistency needed to support long-term programs.
 :::
 
 ::: ctric-amenity-card
 [Tick pathogen testing]{.ctric-amenity-header}
 
-CTRIC will offer fast, reliable detection of tick-borne pathogens — including *Borrelia* spp., *Anaplasma*, *Babesia*, and *Rickettsia* — in ticks submitted by researchers, public health agencies, and surveillance programs. Results will support disease monitoring, risk mapping, and research across Canada.
+CTRIC offers fast, reliable detection of tick-borne pathogens — including *Borrelia* spp., *Anaplasma*, *Babesia*, and *Rickettsia* — in ticks submitted by researchers, public health agencies, and surveillance programs. Results support disease monitoring, risk mapping, and research across Canada.
 :::
 
 ::: ctric-amenity-card
 [Repellency & acaricidal testing]{.ctric-amenity-header}
 
-CTRIC will test repellents, treated fabrics, and acaricidal formulations against live ticks under standardized laboratory conditions. Testing will generate the efficacy data needed for Health Canada PMRA registration, supporting the development of new products from early-stage research through to regulatory submission.
+CTRIC tests repellents, treated fabrics, and acaricidal formulations against live ticks under standardized laboratory conditions. Testing generates the efficacy data needed for Health Canada PMRA registration, supporting the development of new products from early-stage research through to regulatory submission.
 :::
 ::::::
 :::::::
@@ -228,3 +230,21 @@ CTRIC will test repellents, treated fabrics, and acaricidal formulations against
 :::::::::
 ::::::::::
 :::::::::::
+
+```{=html}
+<!-- ═══════════════════════════════════════
+     OFFICIAL WEBSITE
+════════════════════════════════════════ -->
+```
+
+::::: ctric-cta
+:::: ctric-cta-inner
+[Work with CTRIC]{.ctric-cta-title}
+
+::: ctric-cta-sub
+For tick testing, tick supply, and product evaluation services, visit the official CTRIC website.
+:::
+
+[Go to ctric.ca](https://ctric.ca/){.ctric-btn}
+::::
+:::::
