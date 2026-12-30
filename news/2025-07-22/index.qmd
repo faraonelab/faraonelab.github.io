@@ -1,0 +1,16 @@
+---
+title: "Looking at Lyme Podcast: New Research in Lyme Prevention with Dr. Nicoletta Faraone"
+date: '2025-07-22'
+image: ../../images/Nicoletta-Faraone.jpg
+description: "[Read more](https://www.lookingatlyme.ca/2025/07/69-research-lyme-prevention-nicoletta-faraone/)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../images/Nicoletta-Faraone.jpg){fig-align="center"}
+
+Dr. Nicoletta Faraone was the guest on episode 69 of the *Looking at Lyme* podcast. She talks about how ticks detect the odours of their hosts, how they respond to repellents, and how her team uses nanotechnology to develop repellents based on essential oils.
+
+[Listen to the episode](https://www.lookingatlyme.ca/2025/07/69-research-lyme-prevention-nicoletta-faraone/)
+
+{{< include /_share-buttons.html >}}
