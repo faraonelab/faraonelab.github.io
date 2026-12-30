@@ -1,0 +1,20 @@
+---
+title: "Psilocybin Calms Aggressive Fish, New Study Shows"
+date: '2026-05-07'
+image: ../../images/og-logo.png
+description: "[Read more](https://www.frontiersin.org/news/2026/05/07/magic-mushroom-fish-less-aggressive-lazier)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../images/og-logo.png){fig-align="center"}
+
+A low dose of psilocybin, the active compound in magic mushrooms, reduced activity and aggressive swimming bursts in the mangrove rivulus (*Kryptolebias marmoratus*), a naturally aggressive fish. Its social display behaviours were largely unchanged. The study was published in *Frontiers in Behavioral Neuroscience* by Dayna Forsyth (first author) and Dr. Nicoletta Faraone of Acadia University, with Dr. Simon Lamarre (Université de Moncton) and Dr. Suzanne Currie (University of British Columbia).
+
+**In the news**
+
+- [Frontiers: News story about the study](https://www.frontiersin.org/news/2026/05/07/magic-mushroom-fish-less-aggressive-lazier)
+- [Popular Science: Magic mushrooms make mean fish lazier and more chill](https://www.popsci.com/science/magic-mushrooms-fish/)
+- [Read the open-access article](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2026.1767175/full)
+
+{{< include /_share-buttons.html >}}
