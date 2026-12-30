@@ -27,7 +27,9 @@ format:
 
 [Advancing Canada's capacity in tick rearing, pathogen diagnostics, and repellency research — protecting human, animal, and ecosystem health.]{.ctric-hero-sub}
 
+::: {style="text-align: center;"}
 [Visit the official CTRIC website](https://ctric.ca/){.ctric-btn style="background: #2B7A8B; color: #ffffff !important;"}
+:::
 :::
 ::::
 
