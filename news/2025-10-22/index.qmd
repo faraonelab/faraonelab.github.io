@@ -1,0 +1,16 @@
+---
+title: "$755,000 Gift Establishes the Canadian Tick Research and Innovation Centre at Acadia"
+date: '2025-10-22'
+image: ../../ctric/ctric.jpg
+description: "[Read more](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/acadia-establishes-tick-research-and-innovation-centre.html)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../ctric/ctric.jpg){fig-align="center"}
+
+A $755,000 gift from Peter and Susan Gordon of Ontario is making it possible to create the Canadian Tick Research and Innovation Centre (CTRIC) at Acadia University. Opening in 2026 in the Huestis Innovation Pavilion, the centre will rear ticks, test them for pathogens, and evaluate repellents. Its "tickery" will breed Canadian blacklegged and dog ticks, so researchers no longer have to rely on ticks imported from the United States.
+
+[Read the full story from Acadia University](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/acadia-establishes-tick-research-and-innovation-centre.html)
+
+{{< include /_share-buttons.html >}}
