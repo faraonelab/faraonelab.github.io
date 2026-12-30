@@ -1,0 +1,16 @@
+---
+title: "Global News: Lyme Disease Isn't the Only Concern as Tick-Borne Illness Rises in Nova Scotia"
+date: '2026-07-27'
+image: ../../publications/2026_002_in_vitro_assessment_of/ticks.jpg
+description: "[Read more](https://globalnews.ca/news/11995523/lyme-disease-tick-borne-illness-nova-scotia/)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../publications/2026_002_in_vitro_assessment_of/ticks.jpg){fig-align="center"}
+
+Dr. Nicoletta Faraone, Director of the Canadian Tick Research and Innovation Centre (CTRIC), spoke with Global News about the rise of anaplasmosis and other tick-borne diseases in Nova Scotia. She points to shorter, warmer winters and a growing deer population as reasons for the higher risk. Her advice is to prevent bites, check your clothing and body after time outdoors, and see a doctor if you develop flu-like symptoms or a bull's-eye rash.
+
+[Read the full story on Global News](https://globalnews.ca/news/11995523/lyme-disease-tick-borne-illness-nova-scotia/)
+
+{{< include /_share-buttons.html >}}
