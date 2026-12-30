@@ -1,0 +1,16 @@
+---
+title: "CBC News: Fungus Showing Promise as a Tick Killer"
+date: '2025-06-23'
+image: ../fungus/fungi.webp
+description: "[Read more](https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273)"
+author:
+  name: Luis Anholeto
+---
+
+![](../fungus/fungi.webp){fig-align="center"}
+
+CBC News reports on the Faraone Lab's work with *Clonostachys rosea*, a common soil fungus that killed about 70% of blacklegged ticks and about 30% of dog ticks in the lab. Luis Anholeto made the discovery after noticing that ticks collected in Coldbrook, Nova Scotia, were dying within days. The team, which includes Dr. Nicoletta Faraone and Dr. Laura Ferguson, is now studying how the fungus could be turned into a natural tool for backyard tick control. The initial research was funded by the Canadian Lyme Disease Foundation.
+
+[Read the full story on CBC News](https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273)
+
+{{< include /_share-buttons.html >}}
