@@ -1,0 +1,16 @@
+---
+title: "Dr. Nicoletta Faraone on CBC Radio's Quirks & Quarks"
+date: '2026-09-11'
+image: ../../images/ctric.png
+description: "[Read more](https://www.cbc.ca/listen/live-radio/1-51-quirks-and-quirks/clip/16236905-why-scientists-happily-spent-summer-thousands-ticks)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../images/ctric.png){fig-align="center"}
+
+Dr. Nicoletta Faraone joined CBC Radio's national science program *Quirks & Quarks* to talk about ticks and the work of the Canadian Tick Research and Innovation Centre (CTRIC). The segment is titled "Why scientists happily spent their summer with thousands of ticks."
+
+[Listen on CBC Radio](https://www.cbc.ca/listen/live-radio/1-51-quirks-and-quirks/clip/16236905-why-scientists-happily-spent-summer-thousands-ticks)
+
+{{< include /_share-buttons.html >}}
