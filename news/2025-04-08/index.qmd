@@ -1,0 +1,19 @@
+---
+title: "Acadia Researchers Show How Lemongrass Oil Keeps Ticks from Finding Us"
+date: '2025-04-08'
+image: ../../publications/2024-lemongrass-essential-oil-and-deet-inhibi/featured.png
+description: "[Read more](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/acadia-researchers-make-breakthrough-discovery-involving-all-natural-tick-repellant.html)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../publications/2024-lemongrass-essential-oil-and-deet-inhibi/featured.png){fig-align="center"}
+
+Research from the Faraone Lab shows that lemongrass essential oil impairs the ability of blacklegged ticks (*Ixodes scapularis*) to detect humans. Ticks rely mainly on smell to find a host, and the oil masks attractive human odours such as carbon dioxide and butyric acid. The study, published in *Current Research in Insect Science*, was led by Dr. Nicoletta Faraone with Dr. Luis Anholeto, Dr. Kirk Hillier, and Kayla Gaudet.
+
+**In the news**
+
+- [Acadia University: Breakthrough discovery involving all-natural tick repellent](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/acadia-researchers-make-breakthrough-discovery-involving-all-natural-tick-repellant.html)
+- [The Weather Network: Breakthrough discovery offers new era in spring tick defence](https://theweathernetwork.com/en/news/nature/outdoors/breakthrough-discovery-offers-new-era-in-spring-tick-defence)
+
+{{< include /_share-buttons.html >}}
