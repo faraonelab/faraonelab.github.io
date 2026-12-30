@@ -1,0 +1,25 @@
+---
+title: "CTRIC Officially Opens with $1.7 Million in New Funding"
+date: '2026-08-25'
+image: ../../gallery/2026/2.jpg
+description: "[Read more](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/what-makes-ticks-tick-acadia-researchers-awarded-funding-to-find-out.html)"
+author:
+  name: Luis Anholeto
+---
+
+![](../../gallery/2026/2.jpg){fig-align="center"}
+
+The Canadian Tick Research and Innovation Centre (CTRIC) celebrated its official opening at Acadia University with $1.7 million in new federal and provincial funding: $1.2 million from Research Nova Scotia, $455,000 from the Atlantic Canada Opportunities Agency, and $50,000 from the Nova Scotia Department of Health and Wellness.
+
+The Research Nova Scotia project is led by Drs. Nicoletta Faraone, Laura Ferguson, and Neil Kirk Hillier. It will support the development and testing of new tick-control and repellent technologies, along with surveillance of the province's tick species and the pathogens they carry.
+
+**In the news**
+
+- [Acadia University: What makes ticks tick?](https://www2.acadiau.ca/about-acadia/newsroom/news-reader-page/what-makes-ticks-tick-acadia-researchers-awarded-funding-to-find-out.html)
+- [Government of Nova Scotia: Province supports research to strengthen response to tick-borne diseases](https://news.novascotia.ca/en/2026/08/25/province-supports-research-strengthen-response-tick-borne-diseases)
+- [CBC News: Acadia University gets $1.2M to develop new tick repellents](https://www.cbc.ca/news/canada/nova-scotia/acadia-tick-lab-funding-9.7320252)
+- [CTV News: Nova Scotia puts $1.2 million to develop new tick-control research technology](https://www.ctvnews.ca/sci-tech/article/nova-scotia-puts-12-million-to-develop-new-tick-control-research-technology/)
+- [The Weather Network: Nova Scotia invests $1.2M in fight against ticks](https://www.theweathernetwork.com/en/news/lifestyle/community/nova-scotia-invests-1-2m-in-fight-against-ticks-bugs-canada-critter-home-tick-bug-pets-pet)
+- [Springboard Atlantic: Acadia awarded $1.7M to research ticks](https://springboardatlantic.ca/acadia-awarded-1-7m-to-research-ticks/)
+
+{{< include /_share-buttons.html >}}
